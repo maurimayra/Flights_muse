@@ -450,3 +450,14 @@ python databricks_vienti.py --output data/tarjouslennot.csv
 ## Lisenssi
 
 MIT. Katso [LICENSE](LICENSE).
+
+
+## Uudet lahteet 29.12.2026
+
+databricks_vienti.py on omavarainen (vain standardikirjasto) ja hakee:
+Skiplagged MCP anywhere kahdella paivaparilla, DepartGuru Helsinki RSS
+meno-paluut (lahde ja alkuperainen linkki sailyvat), FlyCheapClub
+Helsinki RSS, whentofly anywhere (book_url muuttamattomana) ja Ryanair
+farfnd valituille kohteille. Kiwi MCP aikakatkaisee eika Piratefly anna
+meno-paluuriveja, joten ne eivat ole mukana. Testiajo 29.12.2026:
+148 rivia, ennen 4 Ryanair-rivia.

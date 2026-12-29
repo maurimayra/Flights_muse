@@ -12,6 +12,7 @@ on:
   push:
     paths:
       - databricks_vienti.py
+      - requirements.txt
       - .github/workflows/hinnat.yml
 
 permissions:
