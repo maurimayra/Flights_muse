@@ -1,0 +1,42 @@
+name: Hinnat Databricksiin
+
+# Hakee tarjouslentojen hinnat ulkona (Databricks serverlessista ei
+# paase ulos) ja committoi tuloksen data/tarjouslennot.csv.
+# Databricks-notebook lukee CSV:n GitHubista ja paivittaa taulun
+# workspace.default.tarjouslennot.
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - databricks_vienti.py
+      - .github/workflows/hinnat.yml
+
+permissions:
+  contents: write
+
+jobs:
+  hae-hinnat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Asenna riippuvuudet
+        run: pip install -r requirements.txt
+      - name: Hae hinnat
+        run: python databricks_vienti.py --output data/tarjouslennot.csv
+      - name: Committoi muuttunut CSV
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tarjouslennot.csv
+          if git diff --cached --quiet; then
+            echo "Ei muutoksia, ei committia."
+          else
+            git commit -m "Paivita tarjouslentojen hinnat Databricksia varten"
+            git push
+          fi

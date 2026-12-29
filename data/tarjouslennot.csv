@@ -1,0 +1,5 @@
+kohde,hinta,lahtopaiva,paluupaiva,lentoyhtio_tai_lahde,linkki,hakuaika,on_esimerkkidata,vaihdot_meno,vaihdot_paluu,hintatyyppi
+Lontoo Stansted (STN),55.87,2027-02-10,2027-02-17,Ryanair (ryanair),https://www.skyscanner.fi/liikennevalineet/lennot/hel/stn/270210/270217/,2026-12-29T17:14:39Z,false,0,0,meno+paluu erillisliput
+Lontoo Stansted (STN),84.36,2027-03-10,2027-03-17,Ryanair (ryanair),https://www.skyscanner.fi/liikennevalineet/lennot/hel/stn/270310/270317/,2026-12-29T17:14:44Z,false,0,0,meno+paluu erillisliput
+Milano Bergamo (BGY),84.98,2027-02-10,2027-02-17,Ryanair (ryanair),https://www.skyscanner.fi/liikennevalineet/lennot/hel/bgy/270210/270217/,2026-12-29T17:15:24Z,false,0,0,meno+paluu erillisliput
+Milano Bergamo (BGY),106.47,2027-03-10,2027-03-17,Ryanair (ryanair),https://www.skyscanner.fi/liikennevalineet/lennot/hel/bgy/270310/270317/,2026-12-29T17:15:28Z,false,0,0,meno+paluu erillisliput
